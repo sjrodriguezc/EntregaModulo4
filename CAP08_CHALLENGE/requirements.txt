@@ -1,0 +1,10 @@
+langchain
+langchain-google-genai
+langchain-community
+python-dotenv
+google-search-results
+beautifulsoup4
+requests
+pytest
+lxml
+streamlit
